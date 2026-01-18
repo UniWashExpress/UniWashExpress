@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniwash Express | Clean Clothes, Good Grades</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #0056b3;
+            --secondary: #00d4ff;
+            --dark: #333;
+            --light: #f4f7f6;
+            --accent: #ffcc00;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+            url("https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=1350&q=80");
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .logo {
+            width: 150px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 3.2rem;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: 1.4rem;
+            color: var(--accent);
+        }
+
+        /* SECTIONS */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--primary);
+        }
+
+        /* INFO SECTION */
+        .info-box {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        }
+
+        .info-box h2 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .info-box p {
+            font-size: 1.05rem;
+            margin-bottom: 15px;
+        }
+
+        .info-box ul {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .info-box ul li {
+            margin-bottom: 10px;
+            font-size: 1.05rem;
+        }
+
+        /* PLANS */
+        .pricing {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .plan-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            border-top: 5px solid var(--primary);
+        }
+
+        .plan-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 2.2rem;
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .plan-card ul {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .plan-card ul li {
+            margin: 10px 0;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 14px;
+            border-radius: 8px;
+            border: none;
+            width: 100%;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #004494;
+        }
+
+        /* MODAL */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.6);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 400px;
+            width: 90%;
+            text-align: center;
+        }
+
+        .modal-content h2 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .modal-content p {
+            margin-bottom: 10px;
+        }
+
+        .close-btn {
+            margin-top: 20px;
+            background: #d9534f;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.3rem;
+            }
+
+            .logo {
+                width: 120px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" class="logo" alt="Uniwash Express Logo">
+    <h1>Uniwash Express</h1>
+    <p>"Clean clothes, good grades."</p>
+</header>
+
+<!-- INFO SECTION -->
+<section class="container">
+    <div class="info-box">
+        <h2>Lead City's Smart Choice</h2>
+        <p>
+            We handle your laundry while you handle your books.
+            Specifically designed for <strong>Lead City University students</strong>,
+            we offer a professional <strong>Wash and Fold</strong> service.
+        </p>
+
+        <ul>
+            <li><i class="fas fa-check-circle" style="color:green;"></i> High speed, low cost</li>
+            <li><i class="fas fa-check-circle" style="color:green;"></i> On Campus: Easy pickup and drop-off points</li>
+        </ul>
+    </div>
+</section>
+
+<section class="container" id="plans">
+    <h2 class="section-title">Laundry Plans</h2>
+
+    <div class="pricing">
+        <div class="plan-card">
+            <h3>Basic Wash Plan</h3>
+            <div class="price">₦12,000 / Month</div>
+            <ul>
+                <li>10 clothes per week</li>
+                <li>Up to 40 clothes monthly</li>
+                <li>Washing, drying & folding</li>
+            </ul>
+            <button class="btn" onclick="openModal()">Select Plan</button>
+        </div>
+
+        <div class="plan-card" style="border-top-color: var(--secondary);">
+            <h3>Standard Plan</h3>
+            <div class="price">₦18,000 / Month</div>
+            <ul>
+                <li>15 clothes per week</li>
+                <li>Up to 60 clothes monthly</li>
+                <li>Washing, drying & folding</li>
+            </ul>
+            <button class="btn" onclick="openModal()">Select Plan</button>
+        </div>
+    </div>
+</section>
+
+<!-- PAYMENT MODAL -->
+<div class="modal" id="paymentModal">
+    <div class="modal-content">
+        <h2>Secure Payment</h2>
+        <p>Transfer the plan amount to the account below and send proof to WhatsApp.</p>
+        <hr><br>
+        <p><strong>Bank:</strong> Moniepoint</p>
+        <p><strong>Name:</strong> Chinenye Somila Nwaneri</p>
+        <p><strong>Account:</strong> 7078099540</p>
+
+        <a href="https://wa.me/2348079432709" target="_blank" class="btn" style="margin-top:15px;">
+            Send Proof on WhatsApp
+        </a>
+
+        <button class="btn close-btn" onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Uniwash Express - Lead City University Branch.</p>
+
+    <div style="margin: 15px 0; font-size: 1.1rem;">
+        <!-- WhatsApp Chat -->
+        <a href="https://wa.me/2348079432709" target="_blank" style="color: #25D366; margin: 0 10px; text-decoration: none;">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+
+        <!-- WhatsApp Group -->
+        <a href="https://chat.whatsapp.com/IqNDzLrXSBC5oJcrRKV8SP" target="_blank" style="color: #25D366; margin: 0 10px; text-decoration: none;">
+            <i class="fas fa-users"></i> Join WhatsApp Group
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:uniwashexpress@gmail.com" style="color: #ffcc00; margin: 0 10px; text-decoration: none;">
+            <i class="fas fa-envelope"></i> Email Us
+        </a>
+    </div>
+
+    <p>Phone: 08169765890, 07078099540</p>
+</footer>
+
+
+<script>
+    function openModal() {
+        document.getElementById("paymentModal").style.display = "flex";
+    }
+
+    function closeModal() {
+        document.getElementById("paymentModal").style.display = "none";
+    }
+</script>
+
+</body>
+</html>
